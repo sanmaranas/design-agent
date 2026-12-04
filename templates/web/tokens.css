@@ -1,0 +1,62 @@
+/* Tokens de design: ponto de partida para peças em HTML/CSS.
+   Troque os valores pelos da marca; mantenha os nomes. */
+:root {
+  /* Cor */
+  --color-bg: #fafaf9;
+  --color-surface: #ffffff;
+  --color-text: #111113;
+  --color-text-muted: #5b5b66;
+  --color-border: #e6e6ea;
+  --color-accent: #3b4cff;
+  --color-accent-contrast: #ffffff;
+
+  /* Tipografia */
+  --font-display: "Instrument Serif", "Fraunces", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* escala 1.25 em telas pequenas, cresce com a viewport */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  --text-2xl: clamp(2rem, 1.4rem + 2.4vw, 3.25rem);
+  --text-3xl: clamp(2.75rem, 1.6rem + 4.8vw, 5.5rem);
+  --leading-tight: 1.05;
+  --leading-body: 1.55;
+  --tracking-tight: -0.02em;
+  --tracking-caps: 0.06em;
+
+  /* Espaçamento (base 8) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 16px; --space-4: 24px;
+  --space-5: 32px; --space-6: 48px; --space-7: 64px; --space-8: 96px; --space-9: 128px;
+
+  /* Layout */
+  --container: 1280px;
+  --gutter: 24px;
+
+  /* Forma */
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px; --radius-xl: 24px; --radius-full: 999px;
+  --shadow-sm: 0 1px 2px rgb(17 17 19 / 0.06);
+  --shadow-md: 0 8px 24px -8px rgb(17 17 19 / 0.14);
+  --shadow-lg: 0 24px 48px -16px rgb(17 17 19 / 0.22);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 150ms; --dur-base: 250ms; --dur-slow: 500ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0c0c0e;
+    --color-surface: #151518;
+    --color-text: #f2f2f3;
+    --color-text-muted: #a1a1aa;
+    --color-border: #26262b;
+    --color-accent: #7c8cff;
+    --color-accent-contrast: #0c0c0e;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-base: 0ms; --dur-slow: 0ms; }
+}
