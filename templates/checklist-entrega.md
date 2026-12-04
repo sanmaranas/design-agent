@@ -5,6 +5,9 @@
 - [ ] Texto aprovado preservado (nomes, @, preços, números, datas, pontuação)
 - [ ] Logotipo correto, sem distorção, na área de proteção
 - [ ] Nenhuma letra ou dado distorcido por gerador de imagem
+- [ ] Imagens geradas revisadas (mãos, proporções, sombras, perspectiva, luz, produto)
+- [ ] Fotos do cliente fiéis (rosto, pose, roupa, produto, local)
+- [ ] Base = última versão aprovada; decisões fora do pedido preservadas
 
 ## Composição
 - [ ] Mensagem principal é a primeira coisa percebida
@@ -19,6 +22,7 @@
 - [ ] sRGB
 - [ ] Transparência correta (PNG) quando pedida
 - [ ] Carrossel: um arquivo por slide, em ordem, conferido no celular
+- [ ] Elementos importantes fora das áreas de corte e da interface da plataforma
 
 ## Impressão
 - [ ] Tamanho final + sangria corretos
@@ -27,7 +31,15 @@
 - [ ] Preto de texto 100K; fontes incorporadas ou em curvas
 - [ ] Marcas de corte; PDF no padrão pedido (ou identificado como prova)
 
+## Embalagem e acabamentos
+- [ ] Gabarito oficial aplicado; faca em camada própria
+- [ ] Verniz, hot stamping, branco de apoio como cores especiais nomeadas
+- [ ] Nada essencial em dobra, colagem ou corte
+
 ## Arquivos
+- [ ] Arte exportada aberta e comparada com briefing e referência aprovada
+- [ ] Problemas corrigidos e exportado de novo
+- [ ] Editável: informado o que pode ser alterado individualmente
 - [ ] Nomes claros (ver `nomenclatura.md`) e ordem das pranchetas
 - [ ] Formato real de cada arquivo informado
 - [ ] Indicado qual arquivo usar para aprovar, publicar, imprimir ou editar

@@ -4,7 +4,8 @@ Agente de IA de design com o padrão de um **designer gráfico sênior / diretor
 
 ## O que ele faz
 
-- Peças para redes sociais (posts, carrosséis, stories), apresentações, landing pages, identidade visual, materiais impressos.
+- Peças para redes sociais (posts, carrosséis, stories), apresentações, landing pages, identidade visual, peças publicitárias, embalagens e materiais impressos.
+- Avaliações com correções exatas e adaptações entre formatos.
 - Direção de arte a partir de briefing e referências, com composição original.
 - Revisões cirúrgicas que preservam o que já foi aprovado.
 - Preparação de arquivos para publicação e para gráfica, com conferência final.
@@ -26,6 +27,9 @@ referencias/
   producao-illustrator/       pranchetas, camadas, vetores, exportação
   arte-final-impressao/       sangria, CMYK, PDF, provas
   revisao-de-pecas/           aplicar alterações sem quebrar o aprovado
+  imagens-e-logotipos/        fotos do cliente, imagens geradas, logos e textos exatos
+  embalagem-e-acabamentos/    gabarito, faca, verniz, branco de apoio
+  avaliacao-e-adaptacao/      crítica com correções e adaptação de formatos
 templates/
   briefing.md  checklist-entrega.md  nomenclatura.md  spec-de-montagem.md
   web/tokens.css              tokens de design para peças em HTML/CSS
