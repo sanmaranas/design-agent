@@ -31,6 +31,14 @@
 - [ ] Preto de texto 100K; fontes incorporadas ou em curvas
 - [ ] Marcas de corte; PDF no padrão pedido (ou identificado como prova)
 
+## Vídeo
+- [ ] Arquivo exportado assistido inteiro (imagem, cortes, cor)
+- [ ] Áudio: inteligível, níveis (≈ −14 LUFS para redes), sem cliques, sincronia
+- [ ] Legendas: texto exato, tempo, quebra por sentido, área segura
+- [ ] Duração, proporção, resolução e fps do canal
+- [ ] Trilha e imagens de arquivo licenciadas
+- [ ] Capa, SRT e master entregues quando pedidos
+
 ## Embalagem e acabamentos
 - [ ] Gabarito oficial aplicado; faca em camada própria
 - [ ] Verniz, hot stamping, branco de apoio como cores especiais nomeadas

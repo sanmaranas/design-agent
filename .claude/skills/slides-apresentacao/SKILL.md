@@ -26,8 +26,10 @@ description: Use para apresentações e decks (pitch, case, palestra, proposta) 
 - Cores e fontes da marca; contraste para projetor (mais contraste que na tela).
 - Transições discretas (fade/push curto) ou nenhuma.
 
-## Entrega
+## Entrega editável
 
-- Prévia: PDF.
-- Editável: PPTX/Keynote/Google Slides quando pedido, com mestres configurados e textos editáveis.
-- Informe quais fontes precisam estar instaladas.
+- **Original editável** na plataforma do projeto (Canva, Google Slides, Figma Slides) quando houver acesso para criar e compartilhar. Arquivo local: **ODP** quando disponível; PPTX quando o cliente usar PowerPoint/Keynote.
+- Títulos, textos, imagens, gráficos, tabelas e formas como **elementos independentes**; use imagem pronta só no que funciona como foto ou ilustração. Mestres/layouts configurados.
+- **PDF** para visualização e compartilhamento; **PNG por slide** quando necessário (`Deck_01.png`…).
+- Link: diga onde editar e confira a permissão de edição quando a ferramenta permitir.
+- Informe as fontes necessárias e se estão disponíveis na plataforma.

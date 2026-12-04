@@ -16,3 +16,9 @@
 | Prazo | |
 | Entrega | prévia / arte final digital / impressão / arquivo aberto |
 | Especificação da gráfica | sangria, perfil de cor, PDF |
+| Ação esperada | o que o público deve fazer depois de ver |
+| **Vídeo** — duração e proporção | ex.: 30 s, 9:16 |
+| **Vídeo** — material | brutos, locução, trilha (licença), logos, legendas aprovadas |
+| **Vídeo** — tom e referências | filmes, campanhas, videoclipes (links) |
+| **Vídeo** — entregáveis | MP4, master MOV, SRT, capa, projeto aberto |
+| Plataforma de edição da apresentação | Canva, Google Slides, Figma Slides, ODP/PPTX |

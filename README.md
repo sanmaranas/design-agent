@@ -1,10 +1,11 @@
 # design-agent
 
-Agente de IA de design com o padrão de um **designer gráfico sênior / diretor de arte** que domina Adobe Illustrator. Funciona com o Claude Code: as regras ficam em `CLAUDE.md` e os procedimentos em `.claude/skills/`.
+Agente de IA de design e audiovisual com o padrão de um **designer gráfico sênior, diretor de arte e editor audiovisual** que domina o ecossistema Adobe (Illustrator, Photoshop, Premiere Pro, After Effects). Funciona com o Claude Code: as regras ficam em `CLAUDE.md` e os procedimentos em `.claude/skills/`.
 
 ## O que ele faz
 
-- Peças para redes sociais (posts, carrosséis, stories), apresentações, landing pages, identidade visual, peças publicitárias, embalagens e materiais impressos.
+- Peças para redes sociais (posts, carrosséis, stories, Reels), freelas em pacote para Instagram, apresentações editáveis, landing pages, identidade visual, peças publicitárias, embalagens e materiais impressos.
+- Vídeo de todos os formatos: social, publicidade, videoclipe, documentário, séries e cinema; motion design; fotografia e tratamento.
 - Avaliações com correções exatas e adaptações entre formatos.
 - Direção de arte a partir de briefing e referências, com composição original.
 - Revisões cirúrgicas que preservam o que já foi aprovado.
@@ -17,6 +18,8 @@ CLAUDE.md                     regras do agente (lidas automaticamente pelo Claud
 referencias/
   plataformas.md              onde buscar referência e o que estudar em cada uma
   principios.md               grade, tipografia, cor, imagem, motion, componentes
+  audiovisual.md              onde e como estudar cinema, séries, documentário, publicidade
+  especificacoes-plataformas.md  dimensões, áreas seguras, codecs, loudness, legendas
   tendencias-2026.md          linguagens visuais em alta e como usar sem datar a peça
 .claude/skills/
   briefing-e-direcao/         do briefing ao conceito visual
@@ -30,6 +33,12 @@ referencias/
   imagens-e-logotipos/        fotos do cliente, imagens geradas, logos e textos exatos
   embalagem-e-acabamentos/    gabarito, faca, verniz, branco de apoio
   avaliacao-e-adaptacao/      crítica com correções e adaptação de formatos
+  arquivo-aberto/             arquivo-fonte editável e o que informar na entrega
+  freela-redes-sociais/       pacotes de posts, carrosséis, Reels e stories para clientes
+  video-e-edicao/             narrativa, ritmo, cortes, cor, áudio, legendas, exportação
+  cinema-e-documentario/      linguagem de câmera, estrutura, entrevistas, séries, festivais
+  motion-design/              animação gráfica, tipografia em movimento, logos animados
+  fotografia-e-tratamento/    direção de foto, tratamento, retoque, colagem
 templates/
   briefing.md  checklist-entrega.md  nomenclatura.md  spec-de-montagem.md
   web/tokens.css              tokens de design para peças em HTML/CSS
