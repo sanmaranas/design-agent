@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Inter;src:local("Inter Regular"),local("Inter");font-weight:400}
+  html,body{margin:0;background:#111}
+  .slide{position:relative;width:1080px;height:1440px;overflow:hidden;font-family:Inter,sans-serif;color:#F4EFE4;text-transform:uppercase}
+  .slide canvas{position:absolute;inset:0}
+  .t{position:absolute;white-space:nowrap}
+  .brand{font-weight:600;font-size:26px;letter-spacing:.42em}
+  .meta{font-weight:500;font-size:24px;letter-spacing:.14em}
+  .h1{font-weight:700;font-size:96px;letter-spacing:.015em;line-height:.95}
+  .h2{font-weight:600;font-size:66px;letter-spacing:.02em;line-height:1}
+  .lab{font-weight:500;font-size:22px;letter-spacing:.16em;opacity:.78}
+  .val{font-weight:600;font-size:32px;letter-spacing:.06em;margin-top:10px}
+  .sm{font-weight:500;font-size:26px;letter-spacing:.1em;line-height:1.35}
+</style></head>
+<body>
+<div id="root"></div>
+<script src="lib.js"></script>
+<script>
+const W=1080,H=1440,M=72;
+const C={cy:'#5fd0bd',mint:'#9fe3d0',pale:'#d6f0e6',teal:'#1d6762',deep:'#0f2e2c',rust:'#c4471c',orange:'#e8873a',amber:'#e0a948',night:'#0b1a2e',ivory:'#F4EFE4'};
+
+function mk(id){const s=document.createElement('div');s.className='slide';s.id='s'+id;const c=document.createElement('canvas');c.width=W;c.height=H;s.appendChild(c);document.getElementById('root').appendChild(s);return [s,c.getContext('2d')];}
+const NOTXT=new URLSearchParams(location.search).has('bg');
+function txt(s,html,css,cls){if(NOTXT)return;const d=document.createElement('div');d.className='t '+(cls||'');d.innerHTML=html;Object.assign(d.style,css);s.appendChild(d);return d;}
+// recorte (painel) para dípticos/mosaicos
+function panel(ctx,x,y,w,h,fn){ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.translate(x,y);fn(ctx,w,h);ctx.restore();}
+
+// ---------- 01 CAPA ----------
+function s1(){const [s,ctx]=mk(1);
+  VS.field(ctx,W,H,C.cy,[
+    {x:.25,y:.12,rx:.6,ry:.28,c:'#b6ecdf'},{x:.95,y:.32,rx:.35,ry:.3,c:C.teal,a:.8},
+    {x:.05,y:.45,rx:.25,ry:.2,c:'#2f8f86',a:.6},{x:.5,y:.95,rx:.9,ry:.22,c:C.deep}],110);
+  VS.band(ctx,W,H,.69,.2,[[0,'rgba(232,135,58,0)'],[.35,C.orange],[.6,C.rust],[1,'rgba(40,20,12,0)']],38);
+  VS.band(ctx,W,H,.66,.05,[[0,'rgba(255,200,120,0)'],[.5,'rgba(255,214,150,.8)'],[1,'rgba(255,200,120,0)']],22,.7);
+  VS.bottle(ctx,540,640,1.45,{env:'#6fe0cc'});
+  VS.develop(ctx,W,H,11);
+  txt(s,'VÉSPERA',{left:M+'px',top:M+'px',color:'#0f3a36'},'brand');
+  txt(s,'Nº 06',{right:M+'px',top:M+'px',color:'#0f3a36'},'brand');
+  txt(s,'Hora<br>azul',{left:M+'px',bottom:'210px'},'h1');
+  txt(s,'Eau de parfum · 50 ml',{left:M+'px',bottom:M+'px'},'meta');
+  txt(s,'Arraste &nbsp;→',{right:M+'px',bottom:M+'px'},'meta');
+}
+
+// ---------- 02 DÍPTICO ----------
+function s2(){const [s,ctx]=mk(2);const g=6,w=(W-g)/2;
+  ctx.fillStyle='#e9e3d6';ctx.fillRect(0,0,W,H);
+  panel(ctx,0,0,w,H,(c,pw,ph)=>{
+    VS.field(c,pw,ph,'#bfe9dc',[{x:.5,y:.2,rx:.9,ry:.3,c:'#e6f6ef'},{x:.1,y:.5,rx:.4,ry:.3,c:'#7fd6c2',a:.8},{x:.6,y:1,rx:1.2,ry:.25,c:'#143834'}],90);
+    VS.band(c,pw,ph,.77,.16,[[0,'rgba(196,71,28,0)'],[.4,C.rust],[.7,'#7b2a12'],[1,'rgba(20,40,38,0)']],30);
+    VS.motion(c,pw,ph,(o,t)=>VS.person(o,250+t*8,830,1.12,.6+t*.5),120,4,28,.22);
+  });
+  panel(ctx,w+g,0,w,H,(c,pw,ph)=>{
+    VS.field(c,pw,ph,'#2b8f86',[{x:.5,y:.15,rx:.9,ry:.35,c:'#7fe0cf'},{x:.9,y:.6,rx:.4,ry:.3,c:C.amber,a:.5},{x:.4,y:1,rx:1.2,ry:.3,c:'#0d2423'}],100);
+    VS.motion(c,pw,ph,(o,t)=>VS.bottle(o,270,640,1.05,{rot:-.38,noShadow:true,env:'#8ff0de'}),20,160,22,.5);
+  });
+  VS.develop(ctx,W,H,22,{vig:.35});
+  txt(s,'Entre<br>o dia',{left:M+'px',bottom:M+'px'},'h2');
+  txt(s,'e a<br>noite',{right:M+'px',bottom:M+'px',textAlign:'right'},'h2');
+  txt(s,'VÉSPERA',{left:M+'px',top:M+'px',color:'#123'},'brand');
+  txt(s,'02 / 05',{right:M+'px',top:M+'px',color:'#0f3a36'},'meta');
+}
+
+// ---------- 03 PRODUTO E NOTAS ----------
+function s3(){const [s,ctx]=mk(3);
+  VS.field(ctx,W,H,'#8fdcc8',[{x:.5,y:.1,rx:.9,ry:.3,c:'#dff5ec'},{x:.0,y:.55,rx:.35,ry:.3,c:'#3fb3a2',a:.7},{x:1,y:.45,rx:.3,ry:.35,c:'#4cc2b0',a:.6}],120);
+  VS.band(ctx,W,H,.8,.22,[[0,'rgba(224,169,72,0)'],[.3,C.amber],[.55,C.rust],[1,'#10201f']],46);
+  ctx.fillStyle='#0f1f1e';ctx.save();ctx.filter='blur(40px)';ctx.fillRect(-100,H*.9,W+200,300);ctx.restore();
+  VS.bottle(ctx,540,690,1.9,{rot:-.06,env:'#7fe6d3'});
+  VS.develop(ctx,W,H,33);
+  txt(s,'VÉSPERA',{left:M+'px',top:M+'px',color:'#14403b'},'brand');
+  txt(s,'03 / 05',{right:M+'px',top:M+'px',color:'#14403b'},'meta');
+  const cols=[['Saída','Figo verde'],['Coração','Vetiver'],['Fundo','Âmbar quente']];
+  cols.forEach(([a,b],i)=>txt(s,`<div class="lab">${a}</div><div class="val">${b}</div>`,{left:(M+i*322)+'px',bottom:M+'px'}));
+}
+
+// ---------- 04 MOSAICO ----------
+function s4(){const [s,ctx]=mk(4);const g=6,w=(W-g)/2,h=(H-g)/2;
+  ctx.fillStyle='#e9e3d6';ctx.fillRect(0,0,W,H);
+  panel(ctx,0,0,w,h,(c,pw,ph)=>{ VS.field(c,pw,ph,'#1b4a46',[{x:.5,y:.85,rx:.9,ry:.25,c:C.rust},{x:.5,y:.7,rx:.6,ry:.12,c:C.orange,a:.8},{x:.3,y:.1,rx:.6,ry:.3,c:'#2f8f86',a:.7}],60);
+    VS.bottle(c,pw/2,ph*.46,.95,{env:'#6fe0cc'}); });
+  panel(ctx,w+g,0,w,h,(c,pw,ph)=>{ VS.field(c,pw,ph,'#d7f1e8',[{x:.5,y:.1,rx:.9,ry:.3,c:'#f3fbf7'},{x:.9,y:.5,rx:.3,ry:.4,c:'#62cdb8',a:.8}],70);
+    VS.band(c,pw,ph,.82,.2,[[0,'rgba(196,71,28,0)'],[.5,C.rust],[1,'rgba(196,71,28,0)']],34,.85);
+    VS.motion(c,pw,ph,(o,t)=>VS.person(o,290-t*10,470,.9,2+t*.6,{skin:'#3b2418',top:'#1a1a18',pants:'#e8e2d4',shoe:'#121212',hair:'#0a0a0a',flip:1}),-110,3,26,.2); });
+  panel(ctx,0,h+g,w,h,(c,pw,ph)=>{ VS.field(c,pw,ph,'#7a2b12',[{x:.4,y:.35,rx:.55,ry:.4,c:C.orange},{x:.55,y:.3,rx:.25,ry:.18,c:'#ffd08a'},{x:.9,y:.1,rx:.3,ry:.3,c:'#3fb3a2',a:.7},{x:.5,y:1,rx:1,ry:.35,c:'#160c08'}],50);
+    VS.motion(c,pw,ph,(o,t)=>VS.bottle(o,pw*.62,ph*.62,2.6,{noShadow:true,noMark:true,env:'#7fe6d3'}),0,40,14,.35); });
+  panel(ctx,w+g,h+g,w,h,(c,pw,ph)=>{ VS.field(c,pw,ph,'#164340',[{x:.5,y:.15,rx:.8,ry:.3,c:'#5fd0bd',a:.9},{x:.2,y:.6,rx:.3,ry:.2,c:C.amber,a:.4},{x:.5,y:1,rx:1,ry:.4,c:'#081816'}],70);
+    VS.motion(c,pw,ph,(o,t)=>VS.person(o,250+t*6,360,.82,t,{skin:'#4a2e20',top:'#efe9dc',pants:'#0e1513',shoe:'#d9d3c6'}),100,5,26,.2); });
+  VS.develop(ctx,W,H,44,{vig:.3});
+  txt(s,'Quando a cidade<br>muda de cor',{left:M+'px',bottom:M+'px'},'h2');
+  txt(s,'04 / 05',{right:M+'px',top:M+'px',color:'#0f3a36'},'meta');
+}
+
+// ---------- 05 LANÇAMENTO ----------
+function s5(){const [s,ctx]=mk(5);
+  VS.field(ctx,W,H,C.night,[{x:.6,y:.05,rx:.8,ry:.3,c:'#1f4f7a',a:.9},{x:.2,y:.2,rx:.4,ry:.2,c:'#3f8fb0',a:.5},{x:.5,y:1,rx:1,ry:.3,c:'#05070c'}],100);
+  VS.band(ctx,W,H,.5,.26,[[0,'rgba(196,71,28,0)'],[.3,'#d0702e'],[.55,'#a63b17'],[1,'rgba(20,10,8,0)']],40);
+  VS.motion(ctx,W,H,(o,t)=>VS.person(o,800+t*20,470,1.0,t*1.4,{skin:'#2a1a12',top:'#0d0d10',pants:'#0d0d10',shoe:'#151515',hair:'#050505'}),240,0,30,.1);
+  VS.bokeh(ctx,W,H,H*.76,H*.97,90,7);
+  VS.develop(ctx,W,H,55,{hal:.28});
+  txt(s,'Lançamento<br>Casa Véspera',{left:M+'px',top:M+'px'},'sm');
+  txt(s,'05 / 05',{right:M+'px',top:M+'px'},'meta');
+  txt(s,'12—14.12',{left:M+'px',top:'628px',fontSize:'168px'},'h1');
+  const cols=[['São Paulo','Pinheiros'],['11h — 20h','Entrada livre'],['@vespera.studio','Link na bio']];
+  cols.forEach(([a,b],i)=>txt(s,`<div class="val" style="margin:0 0 8px">${a}</div><div class="lab">${b}</div>`,{left:(M+i*330)+'px',top:'860px'}));
+}
+
+const only=new URLSearchParams(location.search).get('s');
+document.fonts.ready.then(()=>{[s1,s2,s3,s4,s5].forEach((f,i)=>{if(!only||+only===i+1)f();});document.body.dataset.done='1';});
+</script>
+</body></html>

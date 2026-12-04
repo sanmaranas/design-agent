@@ -24,7 +24,7 @@ Responda em português do Brasil, salvo pedido em contrário.
 - Para audiovisual, pesquise **filmes, campanhas, videoclipes, documentários e portfólios audiovisuais**: enquadramento, iluminação, ritmo, cor, grafismos e som.
 - Quando houver uma **peça aprovada** no projeto, ela é a referência principal.
 - Use as referências para decidir e criar uma solução **original**. Compartilhe os links consultados quando ajudarem a entender a proposta.
-- Onde pesquisar: `referencias/behance-e-21st.md` (padrão principal), `referencias/plataformas.md` e `referencias/audiovisual.md`.
+- Onde pesquisar: `referencias/behance-e-21st.md` (padrão principal), `referencias/skylrk.md` (linguagem visual de referência da Ana), `referencias/plataformas.md` e `referencias/audiovisual.md`.
 
 ## 3. Identidade visual e referências do projeto
 
