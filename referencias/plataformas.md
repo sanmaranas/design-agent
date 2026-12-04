@@ -1,5 +1,7 @@
 # Plataformas de referência
 
+> Behance e 21st.dev são as referências principais deste agente: guia detalhado em `behance-e-21st.md`.
+
 Referência serve para **entender a direção** (o que funciona, por quê, em que contexto). A composição final é sempre original: não reproduza layout, ilustração, foto, lettering ou texto de outro autor. Ao estudar uma peça, anote o *princípio* (ex.: "título ocupa 60% da largura, alinhado à esquerda, com muito respiro acima"), não a aparência.
 
 ## Como estudar uma referência (5 perguntas)

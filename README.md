@@ -16,6 +16,7 @@ Agente de IA de design e audiovisual com o padrão de um **designer gráfico sê
 ```
 CLAUDE.md                     regras do agente (lidas automaticamente pelo Claude Code)
 referencias/
+  behance-e-21st.md           o padrão principal: como pesquisar e aplicar Behance e 21st.dev
   plataformas.md              onde buscar referência e o que estudar em cada uma
   principios.md               grade, tipografia, cor, imagem, motion, componentes
   audiovisual.md              onde e como estudar cinema, séries, documentário, publicidade
