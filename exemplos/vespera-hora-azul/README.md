@@ -23,3 +23,7 @@ Exportação: MP4 H.264 18 Mbps + AAC 320 kbps (publicação), versão sem trilh
 ## Reel v3 (20 s, shader)
 
 `v3.html`: líquido em shader WebGL (domain warping), frasco como lente de vidro com refração e dispersão, horizonte ciano × ferrugem e tipografia na batida (120 bpm). Gravar com `PG=v3.html node rec2.js "" frames3`; trilha em `trilha3.py`.
+
+## Reel v3 (20 s, shader)
+
+`v3.html`: líquido em shader WebGL (domain warping), frasco como lente de vidro com refração e dispersão, horizonte ciano × ferrugem e tipografia na batida (120 bpm). Gravar com `PG=v3.html node rec2.js "" frames3`; trilha em `trilha3.py`.
