@@ -19,3 +19,7 @@ Em produção real, substitua os renders por fotografia (ver direção de foto e
 `video.html` anima os mesmos elementos em 5 planos (0–3 s capa, 3–6 s figura, 6–8,5 s queda do frasco, 8,5–11,5 s produto e notas, 11,5–15 s lançamento), com vazamento de luz quente nos cortes e grão animado. `node rec.js` grava os quadros; `trilha2.py` sintetiza a trilha original (house francesa, 120 bpm, cortes na batida). Mix: −14 LUFS, pico ≤ −1,5 dBTP.
 
 Exportação: MP4 H.264 18 Mbps + AAC 320 kbps (publicação), versão sem trilha (para adicionar música licenciada no próprio Instagram), master ProRes 422 HQ e capa PNG.
+
+## Reel v3 (20 s, shader)
+
+`v3.html`: líquido em shader WebGL (domain warping), frasco como lente de vidro com refração e dispersão, horizonte ciano × ferrugem e tipografia na batida (120 bpm). Gravar com `PG=v3.html node rec2.js "" frames3`; trilha em `trilha3.py`.
